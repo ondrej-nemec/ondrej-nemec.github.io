@@ -1,0 +1,195 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.toti.core",
+    "module": "toti-core",
+    "version": "1.0.0-alpha4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.toti.lib",
+          "module": "toti-common",
+          "version": {
+            "requires": "1.0.0-alpha4"
+          }
+        },
+        {
+          "group": "com.github.toti.lib",
+          "module": "toti-tcpip",
+          "version": {
+            "requires": "1.0.0-alpha4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "toti-core-1.0.0-alpha4.jar",
+          "url": "toti-core-1.0.0-alpha4.jar",
+          "size": 133684,
+          "sha512": "a920be1c842990f1cedbe05483cd2dc88b27e7dd798e8efcc8be1363b998c254350c5a636d1b0d03550a5ca59aaaa57ad7e053e5dc1afd33bcf76c827c194253",
+          "sha256": "e5c165f71afdc2a1f4381f32e5b7aa659c53578216f919bc5d22fa33585ba11e",
+          "sha1": "183932be1aee64d17e2ec115ab4898e49a3dd703",
+          "md5": "02c6a5e360c63dd45e600e501997edaf"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.objenesis",
+          "module": "objenesis",
+          "version": {
+            "requires": "3.6"
+          }
+        },
+        {
+          "group": "net.bytebuddy",
+          "module": "byte-buddy",
+          "version": {
+            "requires": "1.18.14"
+          }
+        },
+        {
+          "group": "net.bytebuddy",
+          "module": "byte-buddy-agent",
+          "version": {
+            "requires": "1.18.14"
+          }
+        },
+        {
+          "group": "org.eclipse.jetty",
+          "module": "jetty-server",
+          "version": {
+            "requires": "12.1.13"
+          }
+        },
+        {
+          "group": "org.eclipse.jetty.http2",
+          "module": "jetty-http2-server",
+          "version": {
+            "requires": "12.1.13"
+          }
+        },
+        {
+          "group": "org.eclipse.jetty",
+          "module": "jetty-alpn-server",
+          "version": {
+            "requires": "12.1.13"
+          }
+        },
+        {
+          "group": "org.eclipse.jetty",
+          "module": "jetty-alpn-java-server",
+          "version": {
+            "requires": "12.1.13"
+          }
+        },
+        {
+          "group": "org.eclipse.jetty.websocket",
+          "module": "jetty-websocket-jetty-api",
+          "version": {
+            "requires": "12.1.13"
+          }
+        },
+        {
+          "group": "org.eclipse.jetty.websocket",
+          "module": "jetty-websocket-jetty-server",
+          "version": {
+            "requires": "12.1.13"
+          }
+        },
+        {
+          "group": "com.github.toti.lib",
+          "module": "toti-common",
+          "version": {
+            "requires": "1.0.0-alpha4"
+          }
+        },
+        {
+          "group": "com.github.toti.lib",
+          "module": "toti-tcpip",
+          "version": {
+            "requires": "1.0.0-alpha4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "toti-core-1.0.0-alpha4.jar",
+          "url": "toti-core-1.0.0-alpha4.jar",
+          "size": 133684,
+          "sha512": "a920be1c842990f1cedbe05483cd2dc88b27e7dd798e8efcc8be1363b998c254350c5a636d1b0d03550a5ca59aaaa57ad7e053e5dc1afd33bcf76c827c194253",
+          "sha256": "e5c165f71afdc2a1f4381f32e5b7aa659c53578216f919bc5d22fa33585ba11e",
+          "sha1": "183932be1aee64d17e2ec115ab4898e49a3dd703",
+          "md5": "02c6a5e360c63dd45e600e501997edaf"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "toti-core-1.0.0-alpha4-sources.jar",
+          "url": "toti-core-1.0.0-alpha4-sources.jar",
+          "size": 61008,
+          "sha512": "9770ebf886bfaa32bb429c0b6b838e71a59b51a3967e2f4ca8076f4add2b316270e613a8a7d37a47ced0ef38f507b7e60a07709ddddca0153873f91e7e629a2b",
+          "sha256": "bf41a81598884dcfce4921adc5b7347b7a2c845fdb7f11443def5f89427077b3",
+          "sha1": "39466b9b254b16ce05122df07a5859b012822166",
+          "md5": "995ab1aca6178cd9ba8ce7164cf3deac"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "toti-core-1.0.0-alpha4-javadoc.jar",
+          "url": "toti-core-1.0.0-alpha4-javadoc.jar",
+          "size": 356080,
+          "sha512": "a0b7e3160cb9650bf71716ed54522db1a3332c001fc6ef3666fcf526696acc01760a73be43860e6158c8473f0a00c2d8ab719ae5b52b88e5e6fb92c73c2ec3df",
+          "sha256": "58dbd08de2d8645d9d760d5f9b4a774c81e37b27c43f8f60ef73aa23f5ef4c7a",
+          "sha1": "7deb9c3fac0d5ed2966657f25a37fd2a3c397b44",
+          "md5": "abad8f0e7fce00a67ccb6f741db664d3"
+        }
+      ]
+    }
+  ]
+}
