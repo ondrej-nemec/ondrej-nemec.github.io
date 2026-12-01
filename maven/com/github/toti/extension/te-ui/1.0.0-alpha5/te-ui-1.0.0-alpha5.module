@@ -1,0 +1,160 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.toti.extension",
+    "module": "te-ui",
+    "version": "1.0.0-alpha5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.toti.lib",
+          "module": "toti-database",
+          "version": {
+            "requires": "1.0.0-alpha5"
+          }
+        },
+        {
+          "group": "com.github.toti.core",
+          "module": "toti-core",
+          "version": {
+            "requires": "1.0.0-alpha5"
+          }
+        },
+        {
+          "group": "com.github.toti.extension",
+          "module": "te-validation",
+          "version": {
+            "requires": "1.0.0-alpha5"
+          }
+        },
+        {
+          "group": "com.github.toti.extension",
+          "module": "te-templating",
+          "version": {
+            "requires": "1.0.0-alpha5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "te-ui-1.0.0-alpha5.jar",
+          "url": "te-ui-1.0.0-alpha5.jar",
+          "size": 55321,
+          "sha512": "d05605b3087ba90eeeaa70f0a703668a2eab1db577be0d3de54768c393826c276df45c17f207d4d9c876ed265e03df962652a289ad1d567598226eb0a4eede37",
+          "sha256": "f249e2b300005a6fd22d1f1b60a1544e98469b802e856927e31008aea93829d5",
+          "sha1": "78652236ecf1473f24227d414739268cd7a90604",
+          "md5": "07768db8538dbab1a86fad47fda55ed2"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.toti.lib",
+          "module": "toti-database",
+          "version": {
+            "requires": "1.0.0-alpha5"
+          }
+        },
+        {
+          "group": "com.github.toti.core",
+          "module": "toti-core",
+          "version": {
+            "requires": "1.0.0-alpha5"
+          }
+        },
+        {
+          "group": "com.github.toti.extension",
+          "module": "te-validation",
+          "version": {
+            "requires": "1.0.0-alpha5"
+          }
+        },
+        {
+          "group": "com.github.toti.extension",
+          "module": "te-templating",
+          "version": {
+            "requires": "1.0.0-alpha5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "te-ui-1.0.0-alpha5.jar",
+          "url": "te-ui-1.0.0-alpha5.jar",
+          "size": 55321,
+          "sha512": "d05605b3087ba90eeeaa70f0a703668a2eab1db577be0d3de54768c393826c276df45c17f207d4d9c876ed265e03df962652a289ad1d567598226eb0a4eede37",
+          "sha256": "f249e2b300005a6fd22d1f1b60a1544e98469b802e856927e31008aea93829d5",
+          "sha1": "78652236ecf1473f24227d414739268cd7a90604",
+          "md5": "07768db8538dbab1a86fad47fda55ed2"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "te-ui-1.0.0-alpha5-sources.jar",
+          "url": "te-ui-1.0.0-alpha5-sources.jar",
+          "size": 30095,
+          "sha512": "23e34287cb5a25782eb996d81d76d2117b7983197edb5b04afdb7aac8aeebb99ec01ec5bfdffb5bbaa7305bbd6de26a599d8ad22e0fa54760611678b5a5eaedd",
+          "sha256": "1a54c6c4eec8962de83cca2bc983a5d3644d7bbc92c70fa5294b66883cd2ea0e",
+          "sha1": "51dab7c4eae997ae331d65646cf817e8435aa17c",
+          "md5": "bdc3be324ac0bbf3e4a66f6d87a859b3"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "te-ui-1.0.0-alpha5-javadoc.jar",
+          "url": "te-ui-1.0.0-alpha5-javadoc.jar",
+          "size": 233657,
+          "sha512": "d2c583048bb4cce57bf25181b909688bd71e2aef23463deae2976adf9a944c9a43355d77a626e42e3be8eacf22cc43a9513d374a4313148a8de4e607af9ebda1",
+          "sha256": "68096f587c273e7b572d861df9812b023eeeeb602a85ef025e8927e7dfbab40d",
+          "sha1": "30b20aaf080065141cb6e2b09df162f45ff8d714",
+          "md5": "ab6efae446d1aaac5a19d1757c4b77e8"
+        }
+      ]
+    }
+  ]
+}

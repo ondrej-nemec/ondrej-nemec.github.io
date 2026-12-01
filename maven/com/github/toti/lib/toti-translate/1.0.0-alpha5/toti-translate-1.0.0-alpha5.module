@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.toti.lib",
+    "module": "toti-translate",
+    "version": "1.0.0-alpha5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.toti.lib",
+          "module": "toti-common",
+          "version": {
+            "requires": "1.0.0-alpha5"
+          }
+        },
+        {
+          "group": "com.github.toti.lib",
+          "module": "toti-files",
+          "version": {
+            "requires": "1.0.0-alpha5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "toti-translate-1.0.0-alpha5.jar",
+          "url": "toti-translate-1.0.0-alpha5.jar",
+          "size": 6894,
+          "sha512": "0ef0fcb95e549759363ce2d96a31faf9eab5e433b498d337af3718daf6bc32af2b905e426b5bfabba69a59bb37f32ce895bb0425458bc31d98ea48726e8fbbb8",
+          "sha256": "8f81a3755905e4b5a5e94fa02aa1ea37bb348ca4c9ab1a0512e3ac2f4289d555",
+          "sha1": "c31da8b2907b52986cacf43252ce9f5dbf0a2eac",
+          "md5": "2cf97613be5b7fc578d15f386e594d63"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.toti.lib",
+          "module": "toti-common",
+          "version": {
+            "requires": "1.0.0-alpha5"
+          }
+        },
+        {
+          "group": "com.github.toti.lib",
+          "module": "toti-files",
+          "version": {
+            "requires": "1.0.0-alpha5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "toti-translate-1.0.0-alpha5.jar",
+          "url": "toti-translate-1.0.0-alpha5.jar",
+          "size": 6894,
+          "sha512": "0ef0fcb95e549759363ce2d96a31faf9eab5e433b498d337af3718daf6bc32af2b905e426b5bfabba69a59bb37f32ce895bb0425458bc31d98ea48726e8fbbb8",
+          "sha256": "8f81a3755905e4b5a5e94fa02aa1ea37bb348ca4c9ab1a0512e3ac2f4289d555",
+          "sha1": "c31da8b2907b52986cacf43252ce9f5dbf0a2eac",
+          "md5": "2cf97613be5b7fc578d15f386e594d63"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "toti-translate-1.0.0-alpha5-sources.jar",
+          "url": "toti-translate-1.0.0-alpha5-sources.jar",
+          "size": 3475,
+          "sha512": "84e2cbf50516329d4528d13c6e1455c0d31f63b7366d3c127b13f4d72ae4d45bb09234a28e6944dfad843ed8322e221e8ee1aae733a613f7c63196311073d2c5",
+          "sha256": "6566c6a4cc533126524b847dd2deecacb425b7f91b24c5500e6d09e165e3e74d",
+          "sha1": "dbaeeeef4c5a8e2f2ccb985f584bcb30d58b6259",
+          "md5": "eb14f95a08fb35de1c47e201e3df4d24"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "toti-translate-1.0.0-alpha5-javadoc.jar",
+          "url": "toti-translate-1.0.0-alpha5-javadoc.jar",
+          "size": 100862,
+          "sha512": "cea2368bc1f231de9deb8ffa9a47dc1e0605cbc746ee31464bf4008655406c3c339cf0d9b99b7b0b566f7af38080420064fcafdc7a2e90e28467ce4df322acfc",
+          "sha256": "f7409258d0fc31d5b85141f5d64b08f4339b89370ff97d44a3a5125ad71bcdb6",
+          "sha1": "051f9a2af69bbec8611182295f1c69fb2004e9b2",
+          "md5": "1881c7566b3aeed48c788aefe88d44e4"
+        }
+      ]
+    }
+  ]
+}

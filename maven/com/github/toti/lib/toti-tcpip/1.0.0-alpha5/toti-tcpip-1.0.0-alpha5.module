@@ -1,0 +1,146 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.toti.lib",
+    "module": "toti-tcpip",
+    "version": "1.0.0-alpha5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.toti.lib",
+          "module": "toti-common",
+          "version": {
+            "requires": "1.0.0-alpha5"
+          }
+        },
+        {
+          "group": "com.github.toti.lib",
+          "module": "toti-files",
+          "version": {
+            "requires": "1.0.0-alpha5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "toti-tcpip-1.0.0-alpha5.jar",
+          "url": "toti-tcpip-1.0.0-alpha5.jar",
+          "size": 54390,
+          "sha512": "6d325ae4da71b67e970ff42ed6e58c1903bb0d65acc5c0a65909aab318b986a0585e601ec6ccdd322a51cd1b58c7f3c1ef4405f6b288f8be8e4a4c9d935ec39c",
+          "sha256": "e465abb5c8aa973911504e0ad557c6b67f872eb614e5b972889c9cafd2722cad",
+          "sha1": "51916aaced8b068cf685bc25304152c9c86b7d49",
+          "md5": "62e3cc21a4f3aad08fdc3326677cb6e0"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.apache.commons",
+          "module": "commons-lang3",
+          "version": {
+            "requires": "3.20.0"
+          }
+        },
+        {
+          "group": "commons-codec",
+          "module": "commons-codec",
+          "version": {
+            "requires": "1.22.1"
+          }
+        },
+        {
+          "group": "com.github.toti.lib",
+          "module": "toti-common",
+          "version": {
+            "requires": "1.0.0-alpha5"
+          }
+        },
+        {
+          "group": "com.github.toti.lib",
+          "module": "toti-files",
+          "version": {
+            "requires": "1.0.0-alpha5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "toti-tcpip-1.0.0-alpha5.jar",
+          "url": "toti-tcpip-1.0.0-alpha5.jar",
+          "size": 54390,
+          "sha512": "6d325ae4da71b67e970ff42ed6e58c1903bb0d65acc5c0a65909aab318b986a0585e601ec6ccdd322a51cd1b58c7f3c1ef4405f6b288f8be8e4a4c9d935ec39c",
+          "sha256": "e465abb5c8aa973911504e0ad557c6b67f872eb614e5b972889c9cafd2722cad",
+          "sha1": "51916aaced8b068cf685bc25304152c9c86b7d49",
+          "md5": "62e3cc21a4f3aad08fdc3326677cb6e0"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "toti-tcpip-1.0.0-alpha5-sources.jar",
+          "url": "toti-tcpip-1.0.0-alpha5-sources.jar",
+          "size": 26482,
+          "sha512": "3f8e60a78f1d291763bf983ef37baf1dd611393e02ab36abf6d773d5af9ec1f5f3f5d447ca606026bd49a952787309b4f7daf9bca91a1533f166d76c943daf05",
+          "sha256": "8c2dd4af2ae8516a91ccde9b3b7633aa7cb87b8a7c1708286d982db21b124913",
+          "sha1": "8f2136dacdec2a3aac37c65af975d5dbfccaa6bd",
+          "md5": "a7494f79878888f608e92f40094a7e08"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "toti-tcpip-1.0.0-alpha5-javadoc.jar",
+          "url": "toti-tcpip-1.0.0-alpha5-javadoc.jar",
+          "size": 201290,
+          "sha512": "31ab4d41a1cdfb7d90128bc4e3f1c49e04909e8e98eb41504f93d43b1201e10d748004483df1573b5e52f348efeb8d9c3a2d32fe9f511f31449d426f829fff11",
+          "sha256": "cd5612264c9de16498bf6f318699de95f578f3ca64baa74da4ee67ec3a47160e",
+          "sha1": "a746fdb90a1c8086726177057ef0f7ffdf6a330f",
+          "md5": "8713894faed828f52e4a63e5f2e2e43c"
+        }
+      ]
+    }
+  ]
+}

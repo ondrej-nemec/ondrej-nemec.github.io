@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.toti.extension",
+    "module": "te-translator",
+    "version": "1.0.0-alpha5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.toti.core",
+          "module": "toti-core",
+          "version": {
+            "requires": "1.0.0-alpha5"
+          }
+        },
+        {
+          "group": "com.github.toti.lib",
+          "module": "toti-translate",
+          "version": {
+            "requires": "1.0.0-alpha5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "te-translator-1.0.0-alpha5.jar",
+          "url": "te-translator-1.0.0-alpha5.jar",
+          "size": 3777,
+          "sha512": "dfd95745d25a2446111fcfedc9eaceffc30ba0fd4d98e800eeb732cb862f0baf8944370a446b091c1ea85977534a790d684f6f3186a8f7a976dd87361baed3e0",
+          "sha256": "02cce11673fbe132a81e223bece947e8a507b14aec430f5a99c8fb1f0275baae",
+          "sha1": "71a0972b8d3b136f58afed5b8401234f9efb6b14",
+          "md5": "fb271f7058c0669301e7aff12939b698"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.toti.core",
+          "module": "toti-core",
+          "version": {
+            "requires": "1.0.0-alpha5"
+          }
+        },
+        {
+          "group": "com.github.toti.lib",
+          "module": "toti-translate",
+          "version": {
+            "requires": "1.0.0-alpha5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "te-translator-1.0.0-alpha5.jar",
+          "url": "te-translator-1.0.0-alpha5.jar",
+          "size": 3777,
+          "sha512": "dfd95745d25a2446111fcfedc9eaceffc30ba0fd4d98e800eeb732cb862f0baf8944370a446b091c1ea85977534a790d684f6f3186a8f7a976dd87361baed3e0",
+          "sha256": "02cce11673fbe132a81e223bece947e8a507b14aec430f5a99c8fb1f0275baae",
+          "sha1": "71a0972b8d3b136f58afed5b8401234f9efb6b14",
+          "md5": "fb271f7058c0669301e7aff12939b698"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "te-translator-1.0.0-alpha5-sources.jar",
+          "url": "te-translator-1.0.0-alpha5-sources.jar",
+          "size": 2149,
+          "sha512": "e0c7d26d6ef323f2bf0d82a04e64cbe604f0049254c452f09b15673e8cdebbebfce5591f7ee6439e1ad208e5c3f830d93debb791bff2a38561476dac0c31ed04",
+          "sha256": "01739cb9b4861faf00f40b2b2f2326668af2fbc41c1c7fd3bbf91d165c589fa0",
+          "sha1": "dfa574eb29ef8f991a13cc2f94ad4055561b2bbc",
+          "md5": "1f835f719a8fa7db3637dae00e4ff427"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "te-translator-1.0.0-alpha5-javadoc.jar",
+          "url": "te-translator-1.0.0-alpha5-javadoc.jar",
+          "size": 95649,
+          "sha512": "f158abc1d79e40295474b527c1efe45c08396f05b029f3a769940be7af21d20ceb3c08ab04634779460934b83281626a4f065f00be7ea91817c3592f1d68c7ff",
+          "sha256": "eebe177e21e8eba9ac71df65db32776121dc718eefef3e19c7daba465e87f39a",
+          "sha1": "c54553626774efffee0e5ae506b14a9ae1279fa9",
+          "md5": "22b94c70fd5da3b486811fcb52b1dc6d"
+        }
+      ]
+    }
+  ]
+}
