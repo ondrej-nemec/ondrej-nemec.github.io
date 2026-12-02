@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.toti.extension",
+    "module": "te-database",
+    "version": "1.0.0-alpha6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.toti.core",
+          "module": "toti-core",
+          "version": {
+            "requires": "1.0.0-alpha6"
+          }
+        },
+        {
+          "group": "com.github.toti.lib",
+          "module": "toti-database",
+          "version": {
+            "requires": "1.0.0-alpha6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "te-database-1.0.0-alpha6.jar",
+          "url": "te-database-1.0.0-alpha6.jar",
+          "size": 2915,
+          "sha512": "95f7e86d65a7aeb4dbc2a8fdc44c174c65fdb43bdc98993c3146fc2746de3e0d52267b3b8350cd2be135dd97785b207fcfc4c688adb4001b462f8a54f4458e52",
+          "sha256": "123e413f446a800fd4f4ad8db361fec3cb51fc853b5cdbdb6f190de60274908a",
+          "sha1": "436e724c15e0018bd7c9514a24ab0aa343b79730",
+          "md5": "fc5486efdf0fc420f80199b936fb24ff"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.toti.core",
+          "module": "toti-core",
+          "version": {
+            "requires": "1.0.0-alpha6"
+          }
+        },
+        {
+          "group": "com.github.toti.lib",
+          "module": "toti-database",
+          "version": {
+            "requires": "1.0.0-alpha6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "te-database-1.0.0-alpha6.jar",
+          "url": "te-database-1.0.0-alpha6.jar",
+          "size": 2915,
+          "sha512": "95f7e86d65a7aeb4dbc2a8fdc44c174c65fdb43bdc98993c3146fc2746de3e0d52267b3b8350cd2be135dd97785b207fcfc4c688adb4001b462f8a54f4458e52",
+          "sha256": "123e413f446a800fd4f4ad8db361fec3cb51fc853b5cdbdb6f190de60274908a",
+          "sha1": "436e724c15e0018bd7c9514a24ab0aa343b79730",
+          "md5": "fc5486efdf0fc420f80199b936fb24ff"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "te-database-1.0.0-alpha6-sources.jar",
+          "url": "te-database-1.0.0-alpha6-sources.jar",
+          "size": 1602,
+          "sha512": "30b09fc9eb0d6e2d58b929ec728c11efeb5282f202cc171c95e471b0f9ca405b6427648802d16de289cb839747363648edcbe8b57a7db6007ded626cc5459b6b",
+          "sha256": "2c42fb178cfc70a108d2d4e317aa9fce4bbf70d3562e50ec5dcd6b98b1b552f2",
+          "sha1": "a21a6b997aea0bc706bfa437fcd2e6a2f3bac3f4",
+          "md5": "9d36b545eacff909415ee63ab9079ee2"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "te-database-1.0.0-alpha6-javadoc.jar",
+          "url": "te-database-1.0.0-alpha6-javadoc.jar",
+          "size": 92813,
+          "sha512": "b18d739d71ee3ee88e62d2a8f5cb1b4d736128e10784e7e068b4dfcf94b5458b02312bebd08e8783320610cdc7cf9c3beed27f3d872ef0ff756827a082f5f6d6",
+          "sha256": "f8b52bd74e5c8cd8d6c171d9a0a8087271aa3d5f436f961df61b10e5dc1d009d",
+          "sha1": "d1abe45eac49d0fcd54af4fcf0d7b7fcb9d7fad4",
+          "md5": "382f4bbcf9cf4b5a42f11e140f79993a"
+        }
+      ]
+    }
+  ]
+}

@@ -3,8 +3,8 @@
   <groupId>com.github.toti.lib</groupId>
   <artifactId>toti-files</artifactId>
   <versioning>
-    <latest>1.0.0-alpha5</latest>
-    <release>1.0.0-alpha5</release>
+    <latest>1.0.0-alpha6</latest>
+    <release>1.0.0-alpha6</release>
     <versions>
       <version>1.0</version>
       <version>unspecified</version>
@@ -12,7 +12,8 @@
       <version>1.0.0-alpha3</version>
       <version>1.0.0-alpha4</version>
       <version>1.0.0-alpha5</version>
+      <version>1.0.0-alpha6</version>
     </versions>
-    <lastUpdated>20261201203237</lastUpdated>
+    <lastUpdated>20261202185548</lastUpdated>
   </versioning>
 </metadata>

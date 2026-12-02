@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.toti.lib",
+    "module": "toti-files",
+    "version": "1.0.0-alpha6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.toti.lib",
+          "module": "toti-common",
+          "version": {
+            "requires": "1.0.0-alpha6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "toti-files-1.0.0-alpha6.jar",
+          "url": "toti-files-1.0.0-alpha6.jar",
+          "size": 58616,
+          "sha512": "2507b7e0563512b748f285e56000b92ce9b8155e7c7822ef543e62ea8fe7ce8e9e208482b1d5b4957d0defd97a7bc1e95848d36c6934ea0bfc7036dd496c4647",
+          "sha256": "a2a772a0f6fe4fa63ceb784bca11f2a008e2170eaa7a17fc0493297c4e178ecd",
+          "sha1": "826cd72b02035d41e1f4956a6e91718726dda86a",
+          "md5": "672e5a9965e6af79453654a4b3d5663d"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.toti.lib",
+          "module": "toti-common",
+          "version": {
+            "requires": "1.0.0-alpha6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "toti-files-1.0.0-alpha6.jar",
+          "url": "toti-files-1.0.0-alpha6.jar",
+          "size": 58616,
+          "sha512": "2507b7e0563512b748f285e56000b92ce9b8155e7c7822ef543e62ea8fe7ce8e9e208482b1d5b4957d0defd97a7bc1e95848d36c6934ea0bfc7036dd496c4647",
+          "sha256": "a2a772a0f6fe4fa63ceb784bca11f2a008e2170eaa7a17fc0493297c4e178ecd",
+          "sha1": "826cd72b02035d41e1f4956a6e91718726dda86a",
+          "md5": "672e5a9965e6af79453654a4b3d5663d"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "toti-files-1.0.0-alpha6-sources.jar",
+          "url": "toti-files-1.0.0-alpha6-sources.jar",
+          "size": 25990,
+          "sha512": "408ce212ad93568e74a2b708de1763a306b8f0f5a7f85c95177fb0deda4aa6af56c807b2624047eae184db313ac554d680955ba37fb5d53a1448af14acade4d6",
+          "sha256": "1cae66791c3eb82de5f658ff94096e4b304ebb74e7ab35f4ca3823a1f7910bfc",
+          "sha1": "945bdcc5f4bbc6c241950fd02d865d500a2d917f",
+          "md5": "f64217d9beff9cd3cfe424c5411d9e1d"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "toti-files-1.0.0-alpha6-javadoc.jar",
+          "url": "toti-files-1.0.0-alpha6-javadoc.jar",
+          "size": 224372,
+          "sha512": "232187c5d0d1be4957d1d2f50f9e169a35081d911b300e0856bad4661804185a4d2eaba9a01d33a42da89915125a9007e329401b54af70cf81dd8a1de1ddca9e",
+          "sha256": "2ada2066afbc848df3861db253994fb570c4061c53478e782b8456f24aa0b56c",
+          "sha1": "6432edce931d5c2f63686f326667d62c7685b054",
+          "md5": "9a59a4667442d7a7ae6daad47ce79f71"
+        }
+      ]
+    }
+  ]
+}
